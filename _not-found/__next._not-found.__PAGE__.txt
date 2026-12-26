@@ -1,0 +1,28 @@
+1:"$Sreact.fragment"
+2:"/samclick-preview/_next/static/chunks/08mika-44sn50.js"
+3:I[22016,["$2"],""]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+c:I[97367,["$2"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$2"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$2"],"$12"]
+14:I[27201,["$2"],"IconMark"]
+:HL["/samclick-preview/_next/static/chunks/0x0bhpfprmnf_.css","style"]
+7:X
+a:X
+a:C
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"wrap prose","children":[["$","h1",null,{"children":"That page isn’t here"}],["$","p",null,{"children":["$","$L3",null,{"href":"/","children":"Go to the home page"}]}]]}],null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$7"}}]]
+8:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/samclick-preview/_next/static/chunks/0x0bhpfprmnf_.css","precedence":"next"}],["$","script","script-0",{"src":"/samclick-preview/_next/static/chunks/08mika-44sn50.js","async":true}]],["$","html",null,{"lang":"en-IN","className":"g8veta_variable","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","header",null,{"className":"header","children":["$","div",null,{"className":"wrap","children":[["$","$L3",null,{"href":"/","className":"logo","children":["Sam Click ",["$","span",null,{"children":"Jaipur"}]]}],["$","nav",null,{"aria-label":"Main","children":[["$","$L3",null,{"className":"wide","href":"/#films","children":"Films"}],["$","$L3",null,{"className":"wide","href":"/#places","children":"Places"}],["$","$L3",null,{"className":"wide","href":"/#save-the-date","children":"Save the date"}],["$","$L3",null,{"className":"button small","href":"/plan","children":"Plan a shoot"}]]}]]}]}],["$","main",null,{"id":"main","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","div",null,{"className":"wrap prose","children":[["$","h1",null,{"children":"That page isn’t here"}],["$","p",null,{"children":["$","$L3",null,{"href":"/","children":"Go to the home page"}]}]]}],[]]}]}],["$","footer",null,{"className":"footer","children":["$","div",null,{"className":"wrap","children":[["$","p",null,{"className":"footer-line","children":"Your story. Our frame."}],["$","nav",null,{"aria-label":"Footer","children":[["$","$L3",null,{"href":"/plan","children":"Plan a shoot"}],["$","a",null,{"href":"https://www.instagram.com/samclickjaipur/","target":"_blank","rel":"noopener","children":"Instagram"}],["$","$L3",null,{"href":"/privacy","children":"Privacy"}]]}],["$","p",null,{"children":"© 2026 Sam Click Jaipur. Pre-wedding films, Jaipur, Rajasthan."}]]}]}]]}]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sam Click Jaipur | Pre-wedding films"}],["$","meta","1",{"name":"description","content":"Cinematic pre-wedding films, photos, reels and drone in Jaipur. Shot at Jal Mahal, Patrika Gate, Hawa Mahal, Albert Hall and the old city."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Sam Click Jaipur | Pre-wedding films"}],["$","meta","4",{"property":"og:description","content":"Cinematic pre-wedding films, photos, reels and drone in Jaipur. Shot at Jal Mahal, Patrika Gate, Hawa Mahal, Albert Hall and the old city."}],["$","meta","5",{"property":"og:site_name","content":"Sam Click Jaipur"}],["$","meta","6",{"property":"og:image","content":"https://zennexlabs.github.io/samclick-preview/images/share.jpg"}],["$","meta","7",{"property":"og:image:width","content":"1200"}],["$","meta","8",{"property":"og:image:height","content":"630"}],["$","meta","9",{"property":"og:image:alt","content":"A couple walking beside the lake at Jal Mahal"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Sam Click Jaipur | Pre-wedding films"}],["$","meta","13",{"name":"twitter:description","content":"Cinematic pre-wedding films, photos, reels and drone in Jaipur. Shot at Jal Mahal, Patrika Gate, Hawa Mahal, Albert Hall and the old city."}],["$","meta","14",{"name":"twitter:image","content":"https://zennexlabs.github.io/samclick-preview/images/share.jpg"}],["$","meta","15",{"name":"twitter:image:alt","content":"A couple walking beside the lake at Jal Mahal"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/samclick-preview/icon.svg?icon.3uqkt2kn1lq17.svg","sizes":"any","type":"image/svg+xml"}],["$","$L14","19",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$7"}},"a":"$@16","u":"$@17","b":"txZ29hJtIumghOPh6UrBi"}
+e:null
+7:300
+17:true
+7:C
+16:0
+9:"$undefined"
+6:"$undefined"
+15:"$undefined"
+f:"$undefined"
